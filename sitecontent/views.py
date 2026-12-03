@@ -4,12 +4,12 @@ from django.contrib.staticfiles import finders
 from django.contrib.staticfiles.storage import staticfiles_storage
 from .models import BookingEnquiry, MediaItem, SiteSettings, Song
 HERO_SLIDES = [
-    ("images/hero/worship-1-white-suit-choir.jpg", "Worship leader in a white suit singing in front of a choir under stage lights", "50% 30%"),
-    ("images/hero/worship-2-wide-stage.jpg", "Wide view of the worship stage with the leader in white, the choir and stage lights", "50% 40%"),
-    ("images/hero/worship-3-colorful-lights.jpg", "Choir and worship leader on stage lit by colorful stage lights", "50% 35%"),
-    ("images/hero/worship-4-sanctuary-choir.jpg", "Worship leader with the choir inside a church sanctuary", "50% 30%"),
-    ("images/hero/worship-5-sunset-waterfall.jpg", "Portrait of the worship leader before a waterfall landscape at sunset", "50% 40%"),
-    ("images/hero/wildlife-6-african-sunset.jpg", "African wildlife silhouetted against a sunset", "50% 60%"),
+    ("images/hero/photo-1.png", "Selected homepage photograph 1", "50% 35%"),
+    ("images/hero/photo-2.png", "Selected homepage photograph 2", "50% 35%"),
+    ("images/hero/photo-3.png", "Selected homepage photograph 3", "50% 35%"),
+    ("images/hero/photo-5.png", "Selected homepage photograph 5", "50% 35%"),
+    ("images/hero/photo-10.png", "Selected homepage photograph 10", "50% 35%"),
+    ("images/hero/photo-12.png", "Selected homepage photograph 12", "50% 35%"),
 ]
 def hero_slides():
     """Photo slides whose image file is present. Missing files are skipped so the page never errors."""
